@@ -1,4 +1,4 @@
-FROM arm64v8/debian:13@sha256:bae5de7730075a189a5c737ca4dbce373ebec3db50852f8117f64cd87ae17504 AS build
+FROM arm64v8/debian:13@sha256:4ce78e12f0e1e0da867396f8ea830d682ad902c61b51beb849de46ed4516a20c AS build
 
 ENV TERM=xterm
 ENV DEBIAN_FRONTEND=noninteractive
@@ -34,7 +34,7 @@ RUN wget -O /tmp/su-exec https://github.com/tianon/gosu/releases/download/${GOSU
   chmod +x /tmp/su-exec && \
   /tmp/su-exec --help >/dev/null
 
-FROM arm64v8/debian:13@sha256:bae5de7730075a189a5c737ca4dbce373ebec3db50852f8117f64cd87ae17504
+FROM arm64v8/debian:13@sha256:4ce78e12f0e1e0da867396f8ea830d682ad902c61b51beb849de46ed4516a20c
 
 ENV CRON_ENABLED=false
 ENV TERM=xterm
